@@ -46,5 +46,5 @@ All Rights Reserved (Academic Project)
 This project was developed as a university academic assignment. All rights reserved by the creator. The code, visual concepts, and underlying logic may not be reproduced, copied, modified, or distributed for any commercial or public use without explicit permission.
 
 # Contact / Links
-GitHub Repository: [ ]
-Live Demo: [ ]
+GitHub Repository: [https://github.com/zhonghanzhe/Hanzhe-Zhong-Labyrinth ]
+Live Demo: [https://zhonghanzhe.github.io/Hanzhe-Zhong-Labyrinth/ ]

@@ -1,5 +1,5 @@
 //hanzhe zhong
-//hzhon003@gold.uk.ac
+//hzhon003@gold.ac.uk
 //33799185
 //04/10/2026
 
@@ -21,7 +21,7 @@ const retroColors = [
 ];//Imitate the color scheme of Super Mario.
 
 function setup() {
-  createCanvas(600, 600);
+  createCanvas(windowWidth, windowHeight);
   
   video = createCapture(VIDEO);
   video.size(600, 600); 
